@@ -82,7 +82,10 @@ async function main() {
       const when = post.platforms?.[0]?.publishedAt ?? post.platforms?.[0]?.scheduledFor ?? post.scheduledFor;
       if (when) r[col("scheduled_at_myt")] = mytString(when);
     }
-    const match = analytics.find((p) => norm(p.content) === norm(r[col("part_1")]));
+    // The post's first item is the short hook when there is one, otherwise part_1.
+    const hookIdx = head.indexOf("hook");
+    const first = (hookIdx >= 0 && r[hookIdx]) || r[col("part_1")];
+    const match = analytics.find((p) => norm(p.content) === norm(first));
     if (match?.analytics) {
       const a = match.analytics;
       r[col("views")] = String(a.views ?? 0);

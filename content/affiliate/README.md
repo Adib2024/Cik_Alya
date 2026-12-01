@@ -23,8 +23,12 @@ curl -sL https://raw.githubusercontent.com/Adib2024/Cik_Alya/main/content/affili
 - Thread = pure health tips: common habit, then the surprise ("tapi pakar kata..."),
   named source, practical steps, one natural Islamic touch. No product in the thread.
 - Product only in the auto-reply (Zernio `firstComment`), labelled "affiliate".
-- 3 dense parts per thread, natural lowercase Malay, "RM" always uppercase,
-  no questions or calls to comment/share.
+- **First post = short hook, under 120 characters** (1-2 lines). Data from 324
+  Threads posts: first posts under 120 chars got ~2x the median views of 250-450
+  char ones. The full explanation goes in the replies (2-3 more parts, each
+  under 500 characters, the Threads limit).
+- Natural lowercase Malay, "RM" always uppercase, no questions or calls to
+  comment/share.
 
 ## Reusing a series
 
@@ -48,5 +52,6 @@ A scheduled task runs every morning (10:43 MYT):
 5. **Golden hours**: new posts rotate 17:00 / 18:00 / 19:00. Once each slot has 3+
    affiliate posts, the best slot becomes the default (1 in 4 posts keeps testing).
 
-Thread layout in Zernio: `content` = part 1, `platformSpecificData.threadItems` =
-parts 1–3, `firstComment` = reply_text, `topic_tag` = Kesihatan.
+Thread layout in Zernio: `content` = hook, `platformSpecificData.threadItems` =
+[hook, ...parts], `firstComment` = reply_text, `topic_tag` = Kesihatan. The `hook`
+column in `threads.csv` holds the first post; `part_1`–`part_3` hold the body.
