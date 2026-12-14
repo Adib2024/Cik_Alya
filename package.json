@@ -7,7 +7,8 @@
     "typecheck": "tsc --noEmit",
     "build": "tsc",
     "card": "node --env-file-if-exists=.env --import tsx src/card.ts",
-    "affiliate-stats": "node --env-file-if-exists=.env --import tsx src/affiliate-stats.ts"
+    "affiliate-stats": "node --env-file-if-exists=.env --import tsx src/affiliate-stats.ts",
+    "fb": "node --env-file-if-exists=.env --import tsx src/facebook.ts"
   },
   "repository": {
     "type": "git",
