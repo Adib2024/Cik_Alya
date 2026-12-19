@@ -46,9 +46,13 @@ A scheduled task runs every morning (10:43 MYT):
    the same product with a different angle is saved as a Zernio draft, and the owner
    gets a notification.
 3. **One affiliate thread per day**: if tomorrow has none, a new one is written for the
-   least recently used product (never the same product two days running) and scheduled.
+   least recently used product whose `category` differs from the affiliate posts the
+   day before and the day after (owner asked 19 Dec 2026: no same category two days
+   running, e.g. no vitamin D after vitamin D) and scheduled. Prefer a category not
+   used in the last 3 days when one is available.
 4. **Sunday recycle**: the 3 best affiliate threads older than 21 days are rewritten
-   with a new hook/angle and become the next days' affiliate posts.
+   with a new hook/angle and become the next days' affiliate posts, ordered so no two
+   neighbouring days share a category (skip a thread whose category would clash).
 5. **Golden hours**: new posts rotate 17:00 / 18:00 / 19:00. Once each slot has 3+
    affiliate posts, the best slot becomes the default (1 in 4 posts keeps testing).
 
