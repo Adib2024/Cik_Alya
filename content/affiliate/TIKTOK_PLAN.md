@@ -98,3 +98,4 @@
 | AFF04 | Kurung Pahang (4 corak: cream floral, black star, pastel watercolour, botanical) | https://vt.tiktok.com/ZS9m19gYBrf7W-Be7wR/ | https://s.shopee.com.my/1qeeagIWH7 | Poster penjual: "Soft Cotton, Berpesak, Kain Susun Tepi" (semak listing sebelum guna dalam caption). Prompt: prompts/KURUNG_PAHANG_OMNI.md |
 
 Video siap diletak dalam Drive folder "Affiliate (jangan auto post)" (id 1GBOB23UGCpalNYo_0o7O5esUz9DlgAS7), nama fail: AFF04_KURUNG_PAHANG.mp4 (klip mentah: AFF04_clip_A1.mp4 dan seterusnya).
+- 26 Dis 2026 (pemilik minta): versi teks Kurung Pahang juga di Threads (T037, 22:00, Zernio 6b2e8a1550eeb942a1a306f9) dan FB Page post teks (20:00, id 1633037906554248_122109073365585087). product_id T037 sengaja kosong supaya task affiliate Threads tak pilih produk pakaian.
