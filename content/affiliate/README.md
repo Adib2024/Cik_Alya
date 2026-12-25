@@ -5,7 +5,7 @@ them as searchable tables; fetch the raw file to use the data in code.
 
 | File | One row per | Key columns |
 |---|---|---|
-| `products.csv` | product | `product_id`, `name`, `category`, `tiktok_link`, `shopee_link`, `verified_facts`, `avoid_claims`, `reply_text`, `first_used`, `last_used`, `times_used` |
+| `products.csv` | product | `product_id`, `name`, `category`, `tiktok_link`, `shopee_link`, `verified_facts`, `avoid_claims`, `reply_text`, `honest_caveat`, `first_used`, `last_used`, `times_used` |
 | `threads.csv` | posted thread | `thread_id`, `series`, `product_id`, `scheduled_at_myt`, `part_1`–`part_3`, `reply_text`, `zernio_post_id`, `views`, `likes`, `replies`, `reposts` |
 
 `threads.product_id` links to `products.product_id`. List values inside a cell
@@ -23,6 +23,7 @@ curl -sL https://raw.githubusercontent.com/Adib2024/Cik_Alya/main/content/affili
 - Thread = pure health tips: common habit, then the surprise ("tapi pakar kata..."),
   named source, practical steps, one natural Islamic touch. No product in the thread.
 - Product only in the auto-reply (Zernio `firstComment`), labelled "affiliate".
+- Honest caveat (owner agreed 25 Dec 2026): the reply includes the product's `honest_caveat` as one short sentence after the benefits and before "(affiliate ya)". Only factual limits (from verified_facts, label or listing); never invent one. The owner may edit the column.
 - **First post = short hook, under 120 characters** (1-2 lines). Data from 324
   Threads posts: first posts under 120 chars got ~2x the median views of 250-450
   char ones. The full explanation goes in the replies (2-3 more parts, each
