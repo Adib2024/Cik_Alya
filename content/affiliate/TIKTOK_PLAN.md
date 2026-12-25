@@ -1,4 +1,4 @@
-# Pelan Video Affiliate TikTok + FB Reels (mula 29 Dis 2026)
+# Pelan Video Affiliate TikTok + FB Reels (mula 29 Dis 2026; baju perempuan mulai 5 Jan 2027)
 
 ## Ringkasan
 - **3 video affiliate seminggu**: Selasa, Khamis, Sabtu, pukul 20:00.
@@ -38,28 +38,49 @@
 - Suplemen mesti ada nombor MAL dan halal.
 - Alat perubatan: sebut "bukan ganti doktor".
 
-## Jadual 2 minggu pertama
-| Tarikh | Produk | Angle | Status fakta |
+## FOKUS: BAJU PEREMPUAN (pemilik putuskan 25 Dis 2026)
+- **Mulai 5 Jan 2027**, video affiliate TikTok/FB HANYA untuk pakaian perempuan:
+  - baju kurung / Raya
+  - blouse / casual muslimah
+  - tudung / shawl
+  - jubah / abaya / dress
+- **Harga:** campuran, iaitu tudung/blouse bawah RM50 dan set Raya/jubah RM50–RM150.
+- **Visual:** gambar/klip dari listing TikTok Shop dalam gaya video sekarang.
+  - Jika boleh, minta *free sample* supaya dapat rakam close-up kain (tangan sahaja, tanpa muka). Ini lebih meyakinkan.
+- **Video kesihatan:** 3 video yang sudah ditulis (Omron 29 Dis, Autan 31 Dis, usmile 2 Jan) kekal untuk minggu ini sahaja.
+- **Threads:** affiliate Threads (task harian) TIDAK berubah, masih produk kesihatan/rumah.
+
+### Jadual
+| Tarikh | Produk | Angle | Status |
 |---|---|---|---|
-| Sel 29 Dis | Omron HEM-7183T1-C | Cuff salah saiz = bacaan lari (BHF, Which?) | ✅ sudah disahkan |
-| Kha 31 Dis | Autan | Cuti sekolah: cara sapu losyen nyamuk pada anak (CDC, EPA) | ✅ sudah disahkan |
-| Sab 2 Jan | usmile Optical White | Ubat gigi "putih segera" ialah color corrector, bukan pemutih | ✅ sudah disahkan |
-| Sel 5 Jan | **Produk baru: barang sekolah** (kasut/beg) | Cara bahagi BAP RM200 (sejajar video 54 pada 7 Jan) | ⏳ perlu produk |
-| Kha 7 Jan | **Produk baru: panas El Nino** (kipas mudah alih / botol air) | Tanda strok haba KKM + cara elak (sejajar video 52 pada 6 Jan) | ⏳ perlu produk |
-| Sab 9 Jan | Vitamin D (VitaHealth) | Siapa yang paling berisiko kurang vitamin D | ✅ sudah disahkan |
+| Sel 29 Dis | Omron | Cuff salah saiz = bacaan lari | ✅ skrip AFF01 |
+| Kha 31 Dis | Autan | Jangan sapu losyen nyamuk pada tangan anak | ✅ skrip AFF02 |
+| Sab 2 Jan | usmile | "Putih segera" = color corrector | ✅ skrip AFF03 |
+| Sel 5 Jan | Blouse / casual muslimah | Cara ukur badan dan baca size chart sebelum beli online | ⏳ perlu produk |
+| Kha 7 Jan | Blouse atau jubah kain ringan | Cuaca panas El Nino: pilih kain yang lebih selesa (fakta kain disahkan dulu) | ⏳ perlu produk |
+| Sab 9 Jan | Tudung / shawl | Cara baca listing: bahan, gambar pembeli sebenar, rating, size | ⏳ perlu produk |
 
-## Kalendar musim (cari produk awal)
-- **Jan:** sekolah dibuka (BAP mula 10/11 Jan); cuaca panas El Nino (hujung Jan–Mac).
-- **Hujung Jan–Feb:** persiapan Ramadan. Ramadan 1448H dijangka bermula sekitar 8 Feb 2027 (sahkan nanti).
-  - Produk yang sesuai: kurma, telekung, alat dapur untuk sahur/iftar (air fryer sesuai di sini).
-- **Mac:** persiapan Raya (Aidilfitri dijangka sekitar 9–10 Mac 2027, sahkan nanti), duit raya, baju.
+### Kalendar musim pakaian
+- **Jan:** blouse dan tudung untuk kerja/sekolah; kain ringan untuk cuaca panas.
+- **Hujung Jan–awal Feb:** jubah/abaya/telekung untuk Ramadan (dijangka bermula sekitar 8 Feb 2027, sahkan nanti).
+- **Feb–awal Mac:** PUNCAK baju kurung Raya (Aidilfitri dijangka sekitar 9–10 Mac 2027, sahkan nanti).
+  - Mula promosi set Raya seawal pertengahan Januari, sebelum orang sibuk beli.
 
-## Cara pilih produk baru
-- **Kedai:** official store atau Mall.
-- **Prestasi:** rating 4.7+, ribuan terjual.
-- **Kesesuaian:** sesuai dengan niche Cik Alya (duit, keluarga, kesihatan, rumah).
-- **Komisen:** keutamaan kepada komisen 8%+, atau produk ada free sample.
-- **Elak:** produk kurus/diet "ajaib", produk tanpa MAL/halal, dan produk yang dakwaannya tak boleh disahkan.
+### Bank angle (berfakta, sesuai gaya Cik Alya)
+1. Cara ukur dada/pinggang/pinggul dan banding dengan size chart.
+2. Jenis kain dan keselesaan dalam cuaca panas (sahkan fakta dulu).
+3. Beza kain baju kurung yang biasa dijual (cotton, crepe, satin), semua fakta disahkan dulu.
+4. Cara jaga baju supaya warna tak cepat pudar: ikut label penjagaan.
+5. Cara baca listing: bahan dinyatakan, gambar pembeli sebenar, rating, berapa terjual.
+6. Ciri pakaian menutup aurat. Topik agama: hanya petik panduan rasmi (contoh JAKIM) yang disahkan.
+7. Beli baju Raya awal: elak saiz habis dan penghantaran lambat (tiada angka direka).
+
+### Cara pilih produk pakaian
+- **Kedai:** kedai dengan rating 4.7+ dan ribuan terjual.
+- **Ulasan:** ada gambar pembeli sebenar dalam ulasan.
+- **Listing lengkap:** bahan kain dan size chart dinyatakan dengan jelas.
+- **Komisen:** keutamaan kepada komisen 10%+ atau produk ada free sample.
+- **Kelemahan jujur:** catat satu kelemahan sebenar dari ulasan (contoh "kain agak nipis, perlu inner").
 
 ## Ukuran kejayaan (semak selepas 4 minggu = 12 video)
 | Ukuran | Sasaran awal |
