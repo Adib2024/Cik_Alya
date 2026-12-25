@@ -91,3 +91,10 @@
 
 - Format atau kategori dengan 0 order selepas 3 video: tukar.
 - Jika follower mula turun atau komen "akaun jual barang", kurangkan kepada 2 seminggu.
+
+## Produk pakaian (video sahaja; JANGAN masukkan dalam products.csv supaya task Threads tak guna)
+| ID video | Produk | TikTok | Shopee | Nota |
+|---|---|---|---|---|
+| AFF04 | Kurung Pahang (4 corak: cream floral, black star, pastel watercolour, botanical) | https://vt.tiktok.com/ZS9m19gYBrf7W-Be7wR/ | https://s.shopee.com.my/1qeeagIWH7 | Poster penjual: "Soft Cotton, Berpesak, Kain Susun Tepi" (semak listing sebelum guna dalam caption). Prompt: prompts/KURUNG_PAHANG_OMNI.md |
+
+Video siap diletak dalam Drive folder "Affiliate (jangan auto post)" (id 1GBOB23UGCpalNYo_0o7O5esUz9DlgAS7), nama fail: AFF04_KURUNG_PAHANG.mp4 (klip mentah: AFF04_clip_A1.mp4 dan seterusnya).
